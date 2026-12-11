@@ -119,35 +119,35 @@ def main():
     next_accountnumber = max(account_info.keys(), default= 1000) + 1
 
 
-while True:
-    print("1. Create New Account")
-    print("2. Deposit Money")
-    print("3. Withdraw Money")
-    print("4. Transfer Money")
-    print("5. Check Balance")
-    print("6. Exit")
+    while True:
+        print("1. Create New Account")
+        print("2. Deposit Money")
+        print("3. Withdraw Money")
+        print("4. Transfer Money")
+        print("5. Check Balance")
+        print("6. Exit")
 
-    choice = int(input("Enter your choice(1 - 6): "))
-    if choice == 1:
-        print("You choose to create new account.")
-        next_accountnumber = create_account(account_info , next_accountnumber)
-    elif choice == 2:
-        print("You choose deposit money.")
-        deposit_money(account_info)
-    elif choice == 3:
-        print("You choose to withdraw money.")
-        withdraw_money(account_info)
-    elif choice == 4:
-        print("You choose to transfer money.")
-        transfer_money(account_info)
-    elif choice == 5:
-        print("You choose to check balance.")
-        check_balance(account_info)
-    elif choice == 6:
-        print("Thank You for visiting us.\n")
-        break
-    else:
-        print("Invalid choice. Pleae select from 1-6.\n")
+        choice = int(input("Enter your choice(1 - 6): "))
+        if choice == 1:
+            print("You choose to create new account.")
+            next_accountnumber = create_account(account_info , next_accountnumber)
+        elif choice == 2:
+            print("You choose deposit money.")
+            deposit_money(account_info)
+        elif choice == 3:
+            print("You choose to withdraw money.")
+            withdraw_money(account_info)
+        elif choice == 4:
+            print("You choose to transfer money.")
+            transfer_money(account_info)
+        elif choice == 5:
+            print("You choose to check balance.")
+            check_balance(account_info)
+        elif choice == 6:
+            print("Thank You for visiting us.\n")
+            break
+        else:
+            print("Invalid choice. Pleae select from 1-6.\n")
 
 if __name__ == "__main__":
     main()
